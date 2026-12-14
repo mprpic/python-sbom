@@ -3,6 +3,28 @@ Changelog
 
 .. towncrier release notes start
 
+.. _release-0-6-0:
+
+0.6.0 (2026-12-14)
+------------------
+
+.. _release-0-6-0-added:
+
+Added
+~~~~~
+
+- Distribution packagers can set ``PYTHON_SBOM_DISABLE=1`` to skip SBOM generation. Projects that use
+  ``python-sbom-backend`` can also build without installing ``python-sbom`` when the switch is set (:pr:`51`) by
+  :user:`gaborbernat`.
+
+.. _release-0-6-0-packaging:
+
+Packaging
+~~~~~~~~~
+
+- GitHub Releases now include the same wheel and source distribution published to PyPI (:pr:`37`) by
+  :user:`gaborbernat`.
+
 .. _release-0-5-0:
 
 0.5.0 (2026-11-19)
