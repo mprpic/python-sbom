@@ -1,2 +1,2 @@
-``python-sbom-backend`` is now built with ``flit-core`` instead of ``uv-build`` so that building the
-wrapper from source does not need a Rust toolchain (:pr:`57`).
+Distribution packagers can now build ``python-sbom-backend`` and its build requirements from source without a Rust
+toolchain. The wrapper uses ``flit-core`` to build its wheel and source distribution.
